@@ -170,3 +170,8 @@ B.Sc. Data Science | Aspiring Data Analyst
 ---
 
 <p align="center"><b>ReviewIQ – Turning Customer Voice into Business Intelligence.</b></p>
+## 🚀 Live Demo
+
+Experience the live ReviewIQ application:
+
+🔗 https://reviewiq-ai-customer-review-analyzer-ceezxqfsck5vxgwbskbuui.streamlit.app/
